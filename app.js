@@ -1,6 +1,6 @@
 // Set your Google Analytics 4 Measurement ID (e.g. "G-XXXXXXXXXX").
 // Leave blank ("") to disable analytics completely with zero network requests.
-const GA_MEASUREMENT_ID = "";
+const GA_MEASUREMENT_ID = "G-F0ZVVTGTLM";
 
 (() => {
   const gridEl = document.getElementById("productGrid");
