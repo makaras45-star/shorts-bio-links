@@ -1,0 +1,44 @@
+[
+  {
+    "number": "06",
+    "title": "Magnetic Under-Cabinet Motion Sensor LED Strip",
+    "image_url": "https://placehold.co/600x600/ffffff/111827?text=Product+%2306",
+    "amazon_url": "https://www.amazon.com/dp/B0EXAMPLE06?tag=yourtag-20",
+    "featured": true
+  },
+  {
+    "number": "05",
+    "title": "Mini USB-C Electric Air Duster & Keyboard Blower",
+    "image_url": "https://placehold.co/600x600/ffffff/111827?text=Product+%2305",
+    "amazon_url": "https://www.amazon.com/dp/B0EXAMPLE05?tag=yourtag-20",
+    "featured": false
+  },
+  {
+    "number": "04",
+    "title": "2-in-1 Foldable MagSafe Travel Charger Stand",
+    "image_url": "https://placehold.co/600x600/ffffff/111827?text=Product+%2304",
+    "amazon_url": "https://www.amazon.com/dp/B0EXAMPLE04?tag=yourtag-20",
+    "featured": true
+  },
+  {
+    "number": "03",
+    "title": "Silicone Magnetic Cable Clips (6-Pack Desk Organizer)",
+    "image_url": "https://placehold.co/600x600/ffffff/111827?text=Product+%2303",
+    "amazon_url": "https://www.amazon.com/dp/B0EXAMPLE03?tag=yourtag-20",
+    "featured": false
+  },
+  {
+    "number": "02",
+    "title": "Rechargeable Touch-Dimming Cordless Desk Lamp",
+    "image_url": "https://placehold.co/600x600/ffffff/111827?text=Product+%2302",
+    "amazon_url": "https://www.amazon.com/dp/B0EXAMPLE02?tag=yourtag-20",
+    "featured": true
+  },
+  {
+    "number": "01",
+    "title": "Pocket-Sized 65W GaN Fast Wall Charger (3-Port)",
+    "image_url": "https://placehold.co/600x600/ffffff/111827?text=Product+%2301",
+    "amazon_url": "https://www.amazon.com/dp/B0EXAMPLE01?tag=yourtag-20",
+    "featured": false
+  }
+]

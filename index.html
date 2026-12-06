@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shorts Finds — Amazon Favorites</title>
+  <meta name="description" content="Quickly find every Amazon product featured in my YouTube Shorts by number or keyword." />
+  <meta name="theme-color" content="#f5f6f8" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-avatar" aria-hidden="true">SF</div>
+        <div class="brand-text">
+          <h1 class="brand-name">Shorts Finds</h1>
+          <p class="brand-tagline">Type the #number from the Short to grab the link</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="search-bar-wrap">
+    <div class="container">
+      <div class="search-box" role="search">
+        <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input
+          id="searchInput"
+          type="search"
+          inputmode="search"
+          autocomplete="off"
+          autocorrect="off"
+          spellcheck="false"
+          placeholder="Search #01, 02, or keyword..."
+          aria-label="Search products by number or keyword"
+        />
+        <button id="clearSearch" class="clear-btn" type="button" aria-label="Clear search" hidden>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="toolbar">
+        <span id="resultsCount" class="results-count" aria-live="polite">Loading finds…</span>
+        <button id="featuredToggle" class="filter-chip" type="button" aria-pressed="false">
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true">
+            <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/>
+          </svg>
+          Featured
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <main class="container main-content">
+    <div id="productGrid" class="product-grid" aria-live="polite"></div>
+
+    <div id="emptyState" class="empty-state" hidden>
+      <p class="empty-title">No matching product found</p>
+      <p class="empty-subtitle">Try typing just the number (like <strong>01</strong>) or a shorter keyword.</p>
+      <button id="resetFilters" class="reset-btn" type="button">Show all products</button>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="disclosure">As an Amazon Associate I earn from qualifying purchases.</p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
