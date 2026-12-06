@@ -101,12 +101,13 @@
 
   function filterProducts(query) {
     const trimmed = query.trim().toLowerCase();
+    const strippedHash = trimmed.replace(/^#/, "");
     const normalizedQueryNum = normalizeNumber(trimmed);
     const terms = trimmed.split(/\s+/).filter(Boolean);
 
     let list = onlyFeatured ? allProducts.filter((p) => Boolean(p.featured)) : allProducts;
 
-    if (!trimmed) {
+    if (!strippedHash) {
       return list;
     }
 
@@ -117,14 +118,16 @@
       const titleLower = String(product.title ?? "").toLowerCase();
 
       const exactNumMatch =
-        normNum === normalizedQueryNum || rawNum === trimmed.replace(/^#/, "");
-      const partialNumMatch = rawNum.includes(trimmed.replace(/^#/, ""));
-      const titleMatch = terms.every(
-        (term) =>
+        normNum === normalizedQueryNum || rawNum === strippedHash;
+      const partialNumMatch = strippedHash.length > 0 && rawNum.includes(strippedHash);
+      const titleMatch = terms.every((term) => {
+        const cleanTerm = term.replace(/^#/, "");
+        return (
           titleLower.includes(term) ||
-          rawNum.includes(term.replace(/^#/, "")) ||
-          normNum === normalizeNumber(term)
-      );
+          (cleanTerm && rawNum.includes(cleanTerm)) ||
+          (cleanTerm && normNum === normalizeNumber(term))
+        );
+      });
 
       if (exactNumMatch) {
         scored.push({ product, score: 3 });
@@ -166,7 +169,7 @@
     gridEl.appendChild(fragment);
   }
 
-  // Allow direct deep-linking from Shorts comments like ?q=01 or #01
+  // Allow direct deep-linking from Shorts comments like ?q=07 or #07
   function applyInitialQueryFromUrl() {
     const params = new URLSearchParams(window.location.search);
     const paramQuery = params.get("q");
@@ -174,6 +177,12 @@
     const initial = paramQuery || hashQuery;
     if (initial) {
       searchInput.value = initial;
+    }
+  }
+
+  function clearUrlQuery() {
+    if (window.location.search || window.location.hash) {
+      window.history.replaceState(null, "", window.location.pathname);
     }
   }
 
@@ -206,6 +215,7 @@
 
   clearBtn.addEventListener("click", () => {
     searchInput.value = "";
+    clearUrlQuery();
     searchInput.focus();
     render();
   });
@@ -220,6 +230,12 @@
     searchInput.value = "";
     onlyFeatured = false;
     featuredToggle.setAttribute("aria-pressed", "false");
+    clearUrlQuery();
+    render();
+  });
+
+  window.addEventListener("hashchange", () => {
+    applyInitialQueryFromUrl();
     render();
   });
 

@@ -1,44 +1,135 @@
 [
   {
+    "number": "19",
+    "title": "Silvervine Fish Cat Kicker Toy 🐟",
+    "image_url": "./images/item_19.jpg",
+    "amazon_url": "https://www.amazon.com/PetBusy-Interactive-Organic-Kittens-Crinkle/dp/B0F3WSTNYQ?crid=3N1HTF8QAD2N0&dib=eyJ2IjoiMSJ9.3X8cIYkjDckET58BOXVFVkKuKMQTxQEdtIAoLU42f2qLfQ7rKKjazRv60mR6vOlhNMjjhMlfzPRNjabpyErjFOPLdHUMOgSGL5pBOdxDUe00le5S9l-VctxExaDo-WHFKBIslVJu9fQ_-wlus8d_uqBfPrvN9b-PKatvYKm9hGWNSampt_YaLABNxTc10nsyBxL3nB_JFHmmLT8bgXNl8tlJN7admHtibvb4q9XP9y1zNz420rw3xIwkSYql7L2yV-gCiNADluNsp6VeRs7IeugrlBfAelgGA21gAJGFT_k.ppduv4bpRDlMyc2S1K1O9nslszIZma78IVrKEBlFQM8&dib_tag=se&keywords=silvervine%2Bcat%2Btoys&qid=1796598338&sprefix=silvervine%2Bcat%2Btoys%2Caps%2C444&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=sl2&tag=nichehacks202-20&linkId=6141a46db12f13d1f55e6152bf7fef0b&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl&ascsubtag=srctok-17be98ed50863",
+    "featured": false
+  },
+  {
+    "number": "18",
+    "title": "Electric Fabric Shaver 🧥✨",
+    "image_url": "./images/item_18.jpg",
+    "amazon_url": "https://link.amazon/B00Hw659w",
+    "featured": false
+  },
+  {
+    "number": "17",
+    "title": "Dog Treat Puzzle Toy 🐶🦴",
+    "image_url": "./images/item_17.jpg",
+    "amazon_url": "https://link.amazon/B0bwEa1Wn",
+    "featured": false
+  },
+  {
+    "number": "16",
+    "title": "Bike Chain Cleaner Kit 🚴✨",
+    "image_url": "./images/item_16.jpg",
+    "amazon_url": "https://link.amazon/B04iuHqQE",
+    "featured": false
+  },
+  {
+    "number": "15",
+    "title": "Mini Desktop Vacuum Cleaner ✨",
+    "image_url": "./images/item_15.jpg",
+    "amazon_url": "https://link.amazon/B06lvAf0n",
+    "featured": false
+  },
+  {
+    "number": "14",
+    "title": "Touchless Foaming Soap Dispenser 🧼✨",
+    "image_url": "./images/item_14.jpg",
+    "amazon_url": "https://link.amazon/B0gZ7oPtT",
+    "featured": false
+  },
+  {
+    "number": "13",
+    "title": "Electric Wine Opener 🍷✨",
+    "image_url": "./images/item_13.jpg",
+    "amazon_url": "https://link.amazon/B08SukmQg",
+    "featured": false
+  },
+  {
+    "number": "12",
+    "title": "Cocktail Shaker Set 🍸",
+    "image_url": "./images/item_12.jpg",
+    "amazon_url": "https://link.amazon/B01qkFbsf",
+    "featured": false
+  },
+  {
+    "number": "11",
+    "title": "Crevice Cleaning Brush Set ✨",
+    "image_url": "./images/item_11.jpg",
+    "amazon_url": "https://link.amazon/B05hB93RC",
+    "featured": false
+  },
+  {
+    "number": "10",
+    "title": "Crystal Ice Ball Maker 🥃",
+    "image_url": "./images/item_10.jpg",
+    "amazon_url": "https://link.amazon/B0iUPEwII",
+    "featured": false
+  },
+  {
+    "number": "09",
+    "title": "Hammock Tree Straps 🌲",
+    "image_url": "./images/item_09.jpg",
+    "amazon_url": "https://link.amazon/B052cjRSa",
+    "featured": false
+  },
+  {
+    "number": "08",
+    "title": "Under Desk Cable Tray 🖤",
+    "image_url": "./images/item_08.avif",
+    "amazon_url": "https://link.amazon/B0chbJcl8",
+    "featured": false
+  },
+  {
+    "number": "07",
+    "title": "Mini Turbo Jet Blower 💨",
+    "image_url": "./images/item_07.jpg",
+    "amazon_url": "https://link.amazon/B0h8733Uy",
+    "featured": false
+  },
+  {
     "number": "06",
-    "title": "Magnetic Under-Cabinet Motion Sensor LED Strip",
-    "image_url": "https://placehold.co/600x600/ffffff/111827?text=Product+%2306",
-    "amazon_url": "https://www.amazon.com/dp/B0EXAMPLE06?tag=yourtag-20",
-    "featured": true
+    "title": "Car Vent Cleaning Gel 🚙",
+    "image_url": "./images/item_06.jpg",
+    "amazon_url": "https://link.amazon/B03B2sVGA",
+    "featured": false
   },
   {
     "number": "05",
-    "title": "Mini USB-C Electric Air Duster & Keyboard Blower",
-    "image_url": "https://placehold.co/600x600/ffffff/111827?text=Product+%2305",
-    "amazon_url": "https://www.amazon.com/dp/B0EXAMPLE05?tag=yourtag-20",
+    "title": "Wrapping Paper Glider 🎁",
+    "image_url": "./images/item_05.png",
+    "amazon_url": "https://link.amazon/B0hQHU7uu",
     "featured": false
   },
   {
     "number": "04",
-    "title": "2-in-1 Foldable MagSafe Travel Charger Stand",
-    "image_url": "https://placehold.co/600x600/ffffff/111827?text=Product+%2304",
-    "amazon_url": "https://www.amazon.com/dp/B0EXAMPLE04?tag=yourtag-20",
-    "featured": true
+    "title": "Magnetic Knife Strip (Space Saver) 🔪",
+    "image_url": "./images/item_04.jpg",
+    "amazon_url": "https://link.amazon/B0brfXJYx",
+    "featured": false
   },
   {
     "number": "03",
-    "title": "Silicone Magnetic Cable Clips (6-Pack Desk Organizer)",
-    "image_url": "https://placehold.co/600x600/ffffff/111827?text=Product+%2303",
-    "amazon_url": "https://www.amazon.com/dp/B0EXAMPLE03?tag=yourtag-20",
+    "title": "Bathroom Mold Remover Gel 🧼",
+    "image_url": "./images/item_03.jpg",
+    "amazon_url": "https://link.amazon/B08Tce8ui",
     "featured": false
   },
   {
     "number": "02",
-    "title": "Rechargeable Touch-Dimming Cordless Desk Lamp",
-    "image_url": "https://placehold.co/600x600/ffffff/111827?text=Product+%2302",
-    "amazon_url": "https://www.amazon.com/dp/B0EXAMPLE02?tag=yourtag-20",
-    "featured": true
+    "title": "Automatic Cat Laser Toy",
+    "image_url": "./images/item_02.jpg",
+    "amazon_url": "https://link.amazon/B03DT6H1R",
+    "featured": false
   },
   {
     "number": "01",
-    "title": "Pocket-Sized 65W GaN Fast Wall Charger (3-Port)",
-    "image_url": "https://placehold.co/600x600/ffffff/111827?text=Product+%2301",
-    "amazon_url": "https://www.amazon.com/dp/B0EXAMPLE01?tag=yourtag-20",
+    "title": "Magnetic Microwave Splatter Cover",
+    "image_url": "./images/item_01.png",
+    "amazon_url": "https://link.amazon/A0audIpoe",
     "featured": false
   }
 ]

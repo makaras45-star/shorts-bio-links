@@ -26,6 +26,7 @@
 
 html {
   -webkit-text-size-adjust: 100%;
+  overflow-x: clip;
 }
 
 body {
@@ -33,6 +34,7 @@ body {
   min-height: 100dvh;
   display: flex;
   flex-direction: column;
+  overflow-x: clip;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   background-color: var(--bg);
   color: var(--text);
@@ -150,9 +152,9 @@ body {
 
 .clear-btn {
   position: absolute;
-  right: 8px;
-  width: 32px;
-  height: 32px;
+  right: 6px;
+  width: 36px;
+  height: 36px;
   border: none;
   border-radius: 8px;
   background: #f3f4f6;
@@ -175,6 +177,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
   margin-top: 8px;
   gap: 8px;
 }
@@ -189,7 +192,8 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  padding: 5px 11px;
+  min-height: 34px;
+  padding: 5px 12px;
   font-size: 0.8rem;
   font-weight: 700;
   font-family: inherit;
@@ -224,6 +228,7 @@ body {
 .product-card {
   display: flex;
   flex-direction: column;
+  min-width: 0;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-card);
@@ -314,6 +319,7 @@ body {
   display: flex;
   flex-direction: column;
   flex: 1;
+  min-width: 0;
   padding: 14px;
   gap: 12px;
 }
@@ -324,6 +330,7 @@ body {
   font-weight: 700;
   line-height: 1.35;
   color: var(--text);
+  word-break: break-word;
   display: -webkit-box;
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
@@ -334,15 +341,16 @@ body {
   margin-top: auto;
   width: 100%;
   min-height: 44px;
-  padding: 10px 14px;
+  padding: 10px 12px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 6px;
   background: var(--cta-bg);
   color: var(--cta-text);
-  font-size: 0.93rem;
+  font-size: 0.92rem;
   font-weight: 800;
+  white-space: nowrap;
   border-radius: var(--radius-btn);
   transition: background-color 0.14s ease;
 }
