@@ -1,3 +1,7 @@
+// Set your Google Analytics 4 Measurement ID (e.g. "G-XXXXXXXXXX").
+// Leave blank ("") to disable analytics completely with zero network requests.
+const GA_MEASUREMENT_ID = "";
+
 (() => {
   const gridEl = document.getElementById("productGrid");
   const searchInput = document.getElementById("searchInput");
@@ -9,6 +13,41 @@
 
   let allProducts = [];
   let onlyFeatured = false;
+  let gaEnabled = false;
+
+  function initAnalytics() {
+    const id = String(GA_MEASUREMENT_ID || "").trim();
+    if (!/^G-[A-Z0-9]+$/i.test(id)) {
+      return;
+    }
+
+    window.dataLayer = window.dataLayer || [];
+    if (typeof window.gtag !== "function") {
+      window.gtag = function () {
+        window.dataLayer.push(arguments);
+      };
+    }
+
+    const script = document.createElement("script");
+    script.async = true;
+    script.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(id)}`;
+    document.head.appendChild(script);
+
+    window.gtag("js", new Date());
+    window.gtag("config", id);
+    gaEnabled = true;
+  }
+
+  function trackAmazonClick(product) {
+    if (!gaEnabled || typeof window.gtag !== "function") {
+      return;
+    }
+    window.gtag("event", "amazon_click", {
+      product_number: formatBadgeNumber(product.number),
+      product_title: String(product.title || "").trim(),
+      transport_type: "beacon",
+    });
+  }
 
   const FALLBACK_IMAGE =
     "data:image/svg+xml;utf8," +
@@ -96,6 +135,7 @@
 
     card.appendChild(media);
     card.appendChild(body);
+    card.addEventListener("click", () => trackAmazonClick(product));
     return card;
   }
 
@@ -187,6 +227,7 @@
   }
 
   async function init() {
+    initAnalytics();
     applyInitialQueryFromUrl();
 
     try {
