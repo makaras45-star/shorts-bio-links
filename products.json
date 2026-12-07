@@ -1,5 +1,12 @@
 [
   {
+    "number": "20",
+    "title": "Pet Grooming Gloves",
+    "image_url": "./images/item_20.jpg",
+    "amazon_url": "https://link.amazon/B0cD5gTO1",
+    "featured": false
+  },
+  {
     "number": "19",
     "title": "Silvervine Fish Cat Kicker Toy 🐟",
     "image_url": "./images/item_19.jpg",
