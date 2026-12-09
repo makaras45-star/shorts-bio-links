@@ -1,5 +1,12 @@
 [
   {
+    "number": "22",
+    "title": "Electric Spin Scrubber 🧽✨",
+    "image_url": "./images/item_22.jpg",
+    "amazon_url": "https://link.amazon/B0gI2RqDW",
+    "featured": false
+  },
+  {
     "number": "21",
     "title": "Mini Pet Hair Remover for Car Detailing Dog Hair Tool Brush(Black)",
     "image_url": "./images/item_21.jpg",
